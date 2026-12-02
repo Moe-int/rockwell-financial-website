@@ -172,3 +172,5 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/northern-territory__parap.jpg | https://commons.wikimedia.org/wiki/File:Parap_Shopping_Village.jpg | CC BY 3.0 | Bidgee
 - uploads/new-south-wales__liverpool.jpg | https://commons.wikimedia.org/wiki/File:Macquarie_Street,_Liverpool_01.jpg | CC BY-SA 4.0 | Chris.sherlock2
 - uploads/new-south-wales__parramatta.jpg | https://commons.wikimedia.org/wiki/File:Parramatta_Skyline_2019.jpg | CC BY-SA 4.0 | ImPrettyGood
+- uploads/queensland__ipswich.jpg | https://commons.wikimedia.org/wiki/File:Bank_of_Australasia,_Ipswich_and_Old_Ipswich_Town_Hall,_Queensland,_Australia.jpg | CC BY-SA 4.0 | Kgbo
+- uploads/queensland__springfield-lakes.jpg | https://commons.wikimedia.org/wiki/File:View_of_Springfield_Lakes_from_Marsdenia_Lookout,_Springfield_Lakes,_2021.jpg | CC BY 4.0 | Kerry Raymond
