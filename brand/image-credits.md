@@ -163,3 +163,9 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/tasmania__devonport.jpg | https://commons.wikimedia.org/wiki/File:Mersey-Devonport-20070325-001.jpg | CC0 | Gary Houston
 - uploads/tasmania__launceston.jpg | https://commons.wikimedia.org/wiki/File:View_from_Trevallyn_to_Tamar_river_Launceston_TAS.JPG | CC BY-SA 4.0 | Ruwoltj
 - uploads/tasmania__sorell.jpg | https://commons.wikimedia.org/wiki/File:Along_Main_Street_Sorrell_-_panoramio.jpg | CC BY 3.0 | Annette Teng
+- uploads/victoria__box-hill.jpg | https://commons.wikimedia.org/wiki/File:Box_Hill_CBD_buildings_looking_east_at_intersection_of_Whitehorse_Road_and_Elgar_Road.jpg | CC BY-SA 2.0 | Philip Mallis
+- uploads/victoria__craigieburn.jpg | https://commons.wikimedia.org/wiki/File:Dorchester_Street_in_Craigieburn,_Melbourne.jpg | CC BY-SA 4.0 | Philip Mallis
+- uploads/victoria__dandenong.jpg | https://commons.wikimedia.org/wiki/File:Dandenong_Town_Hall,_Princes_Hwy,_Dandenong.JPG | CC BY 3.0 | Samitnisti (cropped to landscape)
+- uploads/victoria__footscray.jpg | https://commons.wikimedia.org/wiki/File:City_of_Footscray.jpg | CC BY-SA 4.0 | Sgroey
+- uploads/victoria__frankston.jpg | https://commons.wikimedia.org/wiki/File:Frankston_CBD_and_Pier.JPG | CC BY-SA 4.0 | NouvelleAuteur
+- uploads/victoria__werribee.jpg | https://commons.wikimedia.org/wiki/File:Werribee,_facing_the_You_Yangs_to_the_west._Taken_2017.jpg | CC BY-SA 4.0 | Bob T
