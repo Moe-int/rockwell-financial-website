@@ -196,3 +196,5 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/northern-territory__fannie-bay.jpg | https://commons.wikimedia.org/wiki/File:Fannie_Bay,_2023_(01).jpg | CC BY-SA 4.0 | Bahnfrend
 - uploads/northern-territory__nightcliff.jpg | https://commons.wikimedia.org/wiki/File:Nightcliff_Jetty,_September_2025.jpg | CC BY-SA 4.0 | DaHuzyBru
 - uploads/northern-territory__palmerston.jpg | https://commons.wikimedia.org/wiki/File:Palmerston_War_Memorial_Park,_October_2025_01.jpg | CC BY-SA 4.0 | DaHuzyBru
+- uploads/new-south-wales__chatswood.jpg | https://commons.wikimedia.org/wiki/File:Chatswood_Skyline,_September_2021.jpg | CC BY 2.0 | Andrew Harvey
+- uploads/new-south-wales__hurstville.jpg | https://commons.wikimedia.org/wiki/File:Hurstville_Apartments.JPG | CC BY-SA 3.0 | J Bar
