@@ -31,7 +31,13 @@ jobs:
           git config user.name "rockwell-article-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
-          git merge --no-edit -X theirs origin/main
+          if ! git merge --no-edit -X theirs origin/main; then
+            # e.g. the branch edited a page that main has since removed: main wins
+            git diff --name-only --diff-filter=U | while read -r f; do
+              if git cat-file -e "origin/main:$f" 2>/dev/null; then git checkout origin/main -- "$f"; else git rm -q -- "$f"; fi
+            done
+            git commit --no-edit
+          fi
           python3 tools/publish.py
           git add -A
           git diff --cached --quiet || git commit -m "Rebuild article pages"
