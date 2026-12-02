@@ -158,3 +158,8 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/queensland__townsville.jpg | https://commons.wikimedia.org/wiki/File:View_from_Castle_Hill_Lookout,_Townsville,_2023,_18.jpg | CC BY-SA 4.0 | Kgbo
 - uploads/northern-territory__alice-springs.jpg | https://commons.wikimedia.org/wiki/File:Alice_Springs_3.jpg | CC BY-SA 2.0 | Michael Coghlan
 - uploads/northern-territory__katherine.jpg | https://commons.wikimedia.org/wiki/File:Katherine_River_Katherine_DSC03492.JPG | CC BY-SA 3.0 | Brian Voon Yee Yap (Yewenyi at English Wikipedia)
+- uploads/tasmania__bellerive.jpg | https://commons.wikimedia.org/wiki/File:TasTrip_(51)_Bellerive_2012.jpg | CC BY 2.0 | Owen Allen
+- uploads/tasmania__burnie.jpg | https://commons.wikimedia.org/wiki/File:View_of_Burnie_from_Upper_Burnie_lookout_in_Wilfred_Campbell_Memorial_Reserve.jpg | CC0 | Psypherium
+- uploads/tasmania__devonport.jpg | https://commons.wikimedia.org/wiki/File:Mersey-Devonport-20070325-001.jpg | CC0 | Gary Houston
+- uploads/tasmania__launceston.jpg | https://commons.wikimedia.org/wiki/File:View_from_Trevallyn_to_Tamar_river_Launceston_TAS.JPG | CC BY-SA 4.0 | Ruwoltj
+- uploads/tasmania__sorell.jpg | https://commons.wikimedia.org/wiki/File:Along_Main_Street_Sorrell_-_panoramio.jpg | CC BY 3.0 | Annette Teng
