@@ -207,3 +207,8 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/south-australia__marion.jpg | https://commons.wikimedia.org/wiki/File:Marion_Railway_Station_002_-_RV90_-_11_April_2025.jpg | CC0 | RegionVisitor90
 - uploads/south-australia__mount-barker.jpg | https://commons.wikimedia.org/wiki/File:Mount_Barker_-_RV90_-_18_November_2024_11-52-51.jpg | CC0 | RegionVisitor90
 - uploads/south-australia__prospect.jpg | https://commons.wikimedia.org/wiki/File:Prospect_Rd_N_from_Victoria.jpg | CC BY-SA 3.0 | Orderinchaos
+- uploads/south-australia__elizabeth.jpg | https://commons.wikimedia.org/wiki/File:Clock_Tower_Elizabeth_City_Centre.JPG | CC BY-SA 3.0 (cropped) | Truthnoble
+- uploads/south-australia__gawler.jpg | https://commons.wikimedia.org/wiki/File:ADG_C89_Gawler_Town_Hall.jpg | CC BY-SA 3.0 (cropped) | Orderinchaos
+- uploads/south-australia__mawson-lakes.jpg | https://commons.wikimedia.org/wiki/File:Mawson_lakes_railway_station.jpg | CC BY-SA 4.0 | BRPever
+- uploads/south-australia__modbury.jpg | https://commons.wikimedia.org/wiki/File:Adelaide_O-Bahn_Tea_Tree_Plaza_Interchange.jpg | CC0 | Abesty
+- uploads/south-australia__salisbury.jpg | https://commons.wikimedia.org/wiki/File:Church_Street,_Salisbury_20241130-124515.jpg | CC0 | RegionVisitor90
