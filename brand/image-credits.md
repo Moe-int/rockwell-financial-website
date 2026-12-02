@@ -177,3 +177,4 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/new-south-wales__bankstown.jpg | https://commons.wikimedia.org/wiki/File:Bankstown_metro_entrance.jpg | CC BY 4.0 | JGWhata
 - uploads/new-south-wales__bondi.jpg | https://commons.wikimedia.org/wiki/File:Bondi_from_above.jpg | CC BY-SA 4.0 | Nick Ang
 - uploads/new-south-wales__castle-hill.jpg | https://commons.wikimedia.org/wiki/File:(1)Castle_Hill_apartments.jpg | CC BY-SA 4.0 | Sardaka
+- uploads/queensland__logan-central.jpg | https://commons.wikimedia.org/wiki/File:Wembly_Road_Logan_Central.jpg | CC0 | Shiftchange
