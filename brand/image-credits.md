@@ -187,3 +187,8 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/new-south-wales__blacktown.jpg | https://commons.wikimedia.org/wiki/File:Blacktown_Railway_Station.jpg | CC BY-SA 4.0 | JustARandomEditor123
 - uploads/new-south-wales__campbelltown.jpg | https://commons.wikimedia.org/wiki/File:Mawson_Park,_Campbelltown,_New_South_Wales_01.jpg | CC BY-SA 4.0 | Kgbo
 - uploads/new-south-wales__penrith.jpg | https://commons.wikimedia.org/wiki/File:Victoria_Bridge_-_Nepean_River_-_Penrith_NSW_(5554685112).jpg | CC BY 2.0 | sv1ambo
+- uploads/western-australia__fremantle.jpg | https://commons.wikimedia.org/wiki/File:High_Street,_Fremantle,_seen_from_the_western_end,_May_2026_01.jpg | CC BY-SA 4.0 | Calistemon
+- uploads/western-australia__joondalup.jpg | https://commons.wikimedia.org/wiki/File:Joondalup_Central_Park_fountain_and_walkway.jpg | CC BY-SA 4.0 | Orderinchaos
+- uploads/western-australia__mandurah.jpg | https://commons.wikimedia.org/wiki/File:Mandurah_Foreshore_(4449745877).jpg | CC BY 2.0 | Michael_Spencer from Perth, WA, Australia
+- uploads/western-australia__midland.jpg | https://commons.wikimedia.org/wiki/File:Midland_Town_Hall,_Western_Australia,_April_2026_03.jpg | CC BY-SA 4.0 | Calistemon
+- uploads/western-australia__rockingham.jpg | https://commons.wikimedia.org/wiki/File:Rockingham_Foreshore_and_jetty,_October_2024_04.jpg | CC BY-SA 4.0 | Calistemon
