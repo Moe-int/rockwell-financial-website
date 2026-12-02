@@ -184,3 +184,6 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/victoria__melton.jpg | https://commons.wikimedia.org/wiki/File:MeltonHighSt.JPG | CC BY-SA 3.0 | Mattinbgn
 - uploads/victoria__mildura.jpg | https://commons.wikimedia.org/wiki/File:Murray_River,_Mildura,_Victoria.jpg | CC BY-SA 4.0 | Felkyr
 - uploads/victoria__pakenham.jpg | https://commons.wikimedia.org/wiki/File:Pakenham_Aerial.jpg | CC BY-SA 3.0 | Graeme Bartlett
+- uploads/new-south-wales__blacktown.jpg | https://commons.wikimedia.org/wiki/File:Blacktown_Railway_Station.jpg | CC BY-SA 4.0 | JustARandomEditor123
+- uploads/new-south-wales__campbelltown.jpg | https://commons.wikimedia.org/wiki/File:Mawson_Park,_Campbelltown,_New_South_Wales_01.jpg | CC BY-SA 4.0 | Kgbo
+- uploads/new-south-wales__penrith.jpg | https://commons.wikimedia.org/wiki/File:Victoria_Bridge_-_Nepean_River_-_Penrith_NSW_(5554685112).jpg | CC BY 2.0 | sv1ambo
