@@ -125,3 +125,4 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 | tax.webp | [Camera - Desk - Computer - Notepad - Life (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Camera_-_Desk_-_Computer_-_Notepad_-_Life_(Unsplash).jpg) | Lilly Rum rumandraisin | CC0 |
 | tax_time.webp | [Alarm Clock (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Alarm_Clock_(Unsplash).jpg) | Raul Petri raulpetri | CC0 |
 | the-austral-diff.webp | [Man working on laptop outside (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Man_working_on_laptop_outside_(Unsplash).jpg) | rawpixel.com rawpixel | CC0 |
+| interest-only-vs-principal-and-interest-investors.jpg | [Desktop with laptop and calculator (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg) | Anonymous (Unsplash) | CC0 |
