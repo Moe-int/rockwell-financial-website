@@ -125,3 +125,4 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 | tax.webp | [Camera - Desk - Computer - Notepad - Life (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Camera_-_Desk_-_Computer_-_Notepad_-_Life_(Unsplash).jpg) | Lilly Rum rumandraisin | CC0 |
 | tax_time.webp | [Alarm Clock (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Alarm_Clock_(Unsplash).jpg) | Raul Petri raulpetri | CC0 |
 | the-austral-diff.webp | [Man working on laptop outside (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Man_working_on_laptop_outside_(Unsplash).jpg) | rawpixel.com rawpixel | CC0 |
+| home-equity-investment-property-guide.jpg | [Terrah Holly 2015 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Terrah_Holly_2015_(Unsplash).jpg) | Terrah Holly | CC0 |
