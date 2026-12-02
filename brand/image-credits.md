@@ -169,3 +169,4 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/victoria__footscray.jpg | https://commons.wikimedia.org/wiki/File:City_of_Footscray.jpg | CC BY-SA 4.0 | Sgroey
 - uploads/victoria__frankston.jpg | https://commons.wikimedia.org/wiki/File:Frankston_CBD_and_Pier.JPG | CC BY-SA 4.0 | NouvelleAuteur
 - uploads/victoria__werribee.jpg | https://commons.wikimedia.org/wiki/File:Werribee,_facing_the_You_Yangs_to_the_west._Taken_2017.jpg | CC BY-SA 4.0 | Bob T
+- uploads/northern-territory__parap.jpg | https://commons.wikimedia.org/wiki/File:Parap_Shopping_Village.jpg | CC BY 3.0 | Bidgee
