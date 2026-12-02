@@ -132,3 +132,4 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 | home-equity-investment-property-guide.jpg | [Terrah Holly 2015 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Terrah_Holly_2015_(Unsplash).jpg) | Terrah Holly | CC0 |
 | capital-growth-vs-rental-yield.jpg | [White-house-spring (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White-house-spring_(Unsplash).jpg) | Redd Angelo reddangelo16 | CC0 |
 | rentvesting-explained-australia.jpg | [Apartment building balconies (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Apartment_building_balconies_(Unsplash).jpg) | Naomi Hutchinson naomihutchinson | CC0 |
+| borrowing-capacity-investors-australia.jpg | [White work table with notes, smartphone and laptop (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg) | JESHOOTS.COM jeshoots | CC0 |
