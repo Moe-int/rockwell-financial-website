@@ -145,3 +145,8 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/australian-capital-territory__gungahlin.jpg | https://commons.wikimedia.org/wiki/File:Canberra_red_LRV_down_Gungahlin.jpg | CC BY-SA 4.0 | Mairremena
 - uploads/australian-capital-territory__kingston.jpg | https://commons.wikimedia.org/wiki/File:Kingston_Foreshore_Harbour_2,_December_2016.jpg | CC BY-SA 4.0 | Grahamec
 - uploads/australian-capital-territory__phillip.jpg | https://commons.wikimedia.org/wiki/File:Woden_Town_Centre_viewed_from_Curtin.JPG | CC BY-SA 3.0 | Nick-D
+- uploads/australian-capital-territory__braddon.jpg | https://commons.wikimedia.org/wiki/File:Elder_Street_Braddon_May_2024.jpg | CC BY-SA 4.0 | Nick-D
+- uploads/australian-capital-territory__bruce.jpg | https://commons.wikimedia.org/wiki/File:University_of_Canberra_Concourse_and_Building_8.jpg | CC BY 4.0 | Jtneill
+- uploads/australian-capital-territory__denman-prospect.jpg | https://commons.wikimedia.org/wiki/File:Denman_Prospect_viewed_from_Dairy_Farmers_Hill_July_2021.jpg | CC BY-SA 4.0 | Nick-D
+- uploads/australian-capital-territory__dickson.jpg | https://commons.wikimedia.org/wiki/File:Dickson_Canberra_Northbourne.jpg | CC BY-SA 4.0 | Mairremena
+- uploads/australian-capital-territory__franklin.jpg | https://commons.wikimedia.org/wiki/File:Light_rail_tracks_in_Franklin_July_2018.jpg | CC BY-SA 4.0 | Nick-D
