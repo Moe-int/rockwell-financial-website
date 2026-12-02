@@ -192,3 +192,7 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/western-australia__mandurah.jpg | https://commons.wikimedia.org/wiki/File:Mandurah_Foreshore_(4449745877).jpg | CC BY 2.0 | Michael_Spencer from Perth, WA, Australia
 - uploads/western-australia__midland.jpg | https://commons.wikimedia.org/wiki/File:Midland_Town_Hall,_Western_Australia,_April_2026_03.jpg | CC BY-SA 4.0 | Calistemon
 - uploads/western-australia__rockingham.jpg | https://commons.wikimedia.org/wiki/File:Rockingham_Foreshore_and_jetty,_October_2024_04.jpg | CC BY-SA 4.0 | Calistemon
+- uploads/northern-territory__darwin-city.jpg | https://commons.wikimedia.org/wiki/File:Darwin_(AU),_Darwin_Waterfront_--_2019_--_4423-5.jpg | CC BY-SA 4.0 | Dietmar Rabich
+- uploads/northern-territory__fannie-bay.jpg | https://commons.wikimedia.org/wiki/File:Fannie_Bay,_2023_(01).jpg | CC BY-SA 4.0 | Bahnfrend
+- uploads/northern-territory__nightcliff.jpg | https://commons.wikimedia.org/wiki/File:Nightcliff_Jetty,_September_2025.jpg | CC BY-SA 4.0 | DaHuzyBru
+- uploads/northern-territory__palmerston.jpg | https://commons.wikimedia.org/wiki/File:Palmerston_War_Memorial_Park,_October_2025_01.jpg | CC BY-SA 4.0 | DaHuzyBru
