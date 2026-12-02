@@ -178,3 +178,9 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/new-south-wales__bondi.jpg | https://commons.wikimedia.org/wiki/File:Bondi_from_above.jpg | CC BY-SA 4.0 | Nick Ang
 - uploads/new-south-wales__castle-hill.jpg | https://commons.wikimedia.org/wiki/File:(1)Castle_Hill_apartments.jpg | CC BY-SA 4.0 | Sardaka
 - uploads/queensland__logan-central.jpg | https://commons.wikimedia.org/wiki/File:Wembly_Road_Logan_Central.jpg | CC0 | Shiftchange
+- uploads/victoria__ballarat.jpg | https://commons.wikimedia.org/wiki/File:Sturt_Street,_Ballarat_-_panoramio.jpg | CC BY-SA 3.0 | Richard Horvath
+- uploads/victoria__bendigo.jpg | https://commons.wikimedia.org/wiki/File:Beehive_Building_on_Pall_Mall,_Bendigo,_Victoria,_Australia.jpg | CC BY-SA 3.0 | Dansforth
+- uploads/victoria__geelong.jpg | https://commons.wikimedia.org/wiki/File:Geelong_Waterfront,_east_view_20230218_1.jpg | CC BY-SA 4.0 | DXR
+- uploads/victoria__melton.jpg | https://commons.wikimedia.org/wiki/File:MeltonHighSt.JPG | CC BY-SA 3.0 | Mattinbgn
+- uploads/victoria__mildura.jpg | https://commons.wikimedia.org/wiki/File:Murray_River,_Mildura,_Victoria.jpg | CC BY-SA 4.0 | Felkyr
+- uploads/victoria__pakenham.jpg | https://commons.wikimedia.org/wiki/File:Pakenham_Aerial.jpg | CC BY-SA 3.0 | Graeme Bartlett
