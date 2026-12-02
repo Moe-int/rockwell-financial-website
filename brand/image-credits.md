@@ -140,3 +140,8 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/tasmania__kingston.jpg | https://commons.wikimedia.org/wiki/File:Kingston_Tasmania.jpg | CC BY-SA 4.0 | Netanyahuserious
 - uploads/tasmania__new-town.jpg | https://commons.wikimedia.org/wiki/File:Terrace_houses_at_40-46_New_Town_Road_in_New_Town,_Hobart,_Tasmania_(55535568507).jpg | CC BY-SA 4.0 (cropped) | Philip Mallis
 - uploads/tasmania__sandy-bay.jpg | https://commons.wikimedia.org/wiki/File:Mount_Wellington_from_Sandy_Bay,_Hobart_Tasmania.jpg | CC BY-SA 4.0 | Thennicke
+- uploads/australian-capital-territory__belconnen.jpg | https://commons.wikimedia.org/wiki/File:Belconnen_Town_Centre_and_University_of_Canberra.jpg | CC BY-SA 3.0 | Graeme Bartlett
+- uploads/australian-capital-territory__greenway.jpg | https://commons.wikimedia.org/wiki/File:Tuggeranong_Town_Centre_viewed_from_across_Lake_Tuggeranong_January_2014.jpg | CC BY-SA 3.0 | Nick-D
+- uploads/australian-capital-territory__gungahlin.jpg | https://commons.wikimedia.org/wiki/File:Canberra_red_LRV_down_Gungahlin.jpg | CC BY-SA 4.0 | Mairremena
+- uploads/australian-capital-territory__kingston.jpg | https://commons.wikimedia.org/wiki/File:Kingston_Foreshore_Harbour_2,_December_2016.jpg | CC BY-SA 4.0 | Grahamec
+- uploads/australian-capital-territory__phillip.jpg | https://commons.wikimedia.org/wiki/File:Woden_Town_Centre_viewed_from_Curtin.JPG | CC BY-SA 3.0 | Nick-D
