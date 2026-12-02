@@ -203,3 +203,7 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/western-australia__cannington.jpg | https://commons.wikimedia.org/wiki/File:Cannington_-_Bella_Vita_apartments_from_Cecil.jpg | CC BY 4.0 | Orderinchaos
 - uploads/western-australia__ellenbrook.jpg | https://commons.wikimedia.org/wiki/File:Ellenbrook_Station,_Western_Australia,_December_2024_01.jpg | CC0 | Steelkamp
 - uploads/western-australia__scarborough.jpg | https://commons.wikimedia.org/wiki/File:AUS_Perth,_Stirling,_Scarborough_Beach_025.jpg | CC BY 4.0 | -wuppertaler
+- uploads/south-australia__glenelg.jpg | https://commons.wikimedia.org/wiki/File:Glenelg,_South_Australia_20260820-102458.jpg | CC BY 4.0 | RegionVisitor90
+- uploads/south-australia__marion.jpg | https://commons.wikimedia.org/wiki/File:Marion_Railway_Station_002_-_RV90_-_11_April_2025.jpg | CC0 | RegionVisitor90
+- uploads/south-australia__mount-barker.jpg | https://commons.wikimedia.org/wiki/File:Mount_Barker_-_RV90_-_18_November_2024_11-52-51.jpg | CC0 | RegionVisitor90
+- uploads/south-australia__prospect.jpg | https://commons.wikimedia.org/wiki/File:Prospect_Rd_N_from_Victoria.jpg | CC BY-SA 3.0 | Orderinchaos
