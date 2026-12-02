@@ -156,3 +156,5 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/queensland__surfers-paradise.jpg | https://commons.wikimedia.org/wiki/File:Surfers_Paradise_skyline_in_August_2021,_01.jpg | CC BY-SA 4.0 | Kgbo
 - uploads/queensland__toowoomba.jpg | https://commons.wikimedia.org/wiki/File:View_from_picnic_point_lookout_Toowoomba_-_1.jpg | CC BY-SA 3.0 | Misaochan2
 - uploads/queensland__townsville.jpg | https://commons.wikimedia.org/wiki/File:View_from_Castle_Hill_Lookout,_Townsville,_2023,_18.jpg | CC BY-SA 4.0 | Kgbo
+- uploads/northern-territory__alice-springs.jpg | https://commons.wikimedia.org/wiki/File:Alice_Springs_3.jpg | CC BY-SA 2.0 | Michael Coghlan
+- uploads/northern-territory__katherine.jpg | https://commons.wikimedia.org/wiki/File:Katherine_River_Katherine_DSC03492.JPG | CC BY-SA 3.0 | Brian Voon Yee Yap (Yewenyi at English Wikipedia)
