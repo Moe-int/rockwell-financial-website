@@ -133,3 +133,4 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 | capital-growth-vs-rental-yield.jpg | [White-house-spring (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White-house-spring_(Unsplash).jpg) | Redd Angelo reddangelo16 | CC0 |
 | rentvesting-explained-australia.jpg | [Apartment building balconies (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Apartment_building_balconies_(Unsplash).jpg) | Naomi Hutchinson naomihutchinson | CC0 |
 | borrowing-capacity-investors-australia.jpg | [White work table with notes, smartphone and laptop (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg) | JESHOOTS.COM jeshoots | CC0 |
+| property-retirement-income-australia.jpg | [Old people conversing (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Old_people_conversing_(Unsplash).jpg) | Cristina Gottardi cristina_gottardi | CC0 |
