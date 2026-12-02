@@ -135,3 +135,8 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 | borrowing-capacity-investors-australia.jpg | [White work table with notes, smartphone and laptop (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg) | JESHOOTS.COM jeshoots | CC0 |
 | property-retirement-income-australia.jpg | [Old people conversing (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Old_people_conversing_(Unsplash).jpg) | Cristina Gottardi cristina_gottardi | CC0 |
 | smsf-property-investment-rules.jpg | [Reading Glasses (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Reading_Glasses_(Unsplash).jpg) | James Sutton jamessutton_photography | CC0 |
+- uploads/tasmania__glenorchy.jpg | https://commons.wikimedia.org/wiki/File:Elwick-Glenorchy-P1010363.JPG | CC BY-SA 3.0 | Graeme Bartlett
+- uploads/tasmania__hobart.jpg | https://commons.wikimedia.org/wiki/File:Macquarie_Street_Hobart_CBD.jpg | CC BY-SA 3.0 | Mr Stan Zemanek at English Wikipedia
+- uploads/tasmania__kingston.jpg | https://commons.wikimedia.org/wiki/File:Kingston_Tasmania.jpg | CC BY-SA 4.0 | Netanyahuserious
+- uploads/tasmania__new-town.jpg | https://commons.wikimedia.org/wiki/File:Terrace_houses_at_40-46_New_Town_Road_in_New_Town,_Hobart,_Tasmania_(55535568507).jpg | CC BY-SA 4.0 (cropped) | Philip Mallis
+- uploads/tasmania__sandy-bay.jpg | https://commons.wikimedia.org/wiki/File:Mount_Wellington_from_Sandy_Bay,_Hobart_Tasmania.jpg | CC BY-SA 4.0 | Thennicke
