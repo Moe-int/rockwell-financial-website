@@ -66,6 +66,11 @@ def render(l, depth):
     t=re.sub(r'<div class="author-box".*?</div></div>','',t,count=1,flags=re.S)
     t=t.replace("<h4>More articles</h4>",f"<h4>{'Areas in '+esc(l['name']) if kids else 'Nearby locations'}</h4>")
     t=t.replace('<aside class="side">','<aside class="side loc">')
+    cr=l.get("img_credit","")
+    if cr.count("|")>=3:
+        _,u,lic,au=[x.strip() for x in cr.split("|")[:4]]
+        cap=f'<p style="font-size:12px;color:#5b6b66;margin:6px 0 18px">Photo: <a href="{esc(u)}" rel="nofollow noopener">{esc(au or "Wikimedia Commons")}</a>, {esc(lic)}, via Wikimedia Commons</p>'
+        t=re.sub(r'(<img[^>]*class="featured"[^>]*>)',lambda m:m.group(1)+cap,t,count=1)
     t=t.replace(f'<a class="btn btn-ghost" href="{pre}insights/">More insights</a>',f'<a class="btn btn-ghost" href="{pre}property-investment/">All locations</a>')
     out=ROOT/l["path"]; out.mkdir(parents=True,exist_ok=True); (out/"index.html").write_text(t)
 

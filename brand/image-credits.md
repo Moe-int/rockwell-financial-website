@@ -150,3 +150,9 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/australian-capital-territory__denman-prospect.jpg | https://commons.wikimedia.org/wiki/File:Denman_Prospect_viewed_from_Dairy_Farmers_Hill_July_2021.jpg | CC BY-SA 4.0 | Nick-D
 - uploads/australian-capital-territory__dickson.jpg | https://commons.wikimedia.org/wiki/File:Dickson_Canberra_Northbourne.jpg | CC BY-SA 4.0 | Mairremena
 - uploads/australian-capital-territory__franklin.jpg | https://commons.wikimedia.org/wiki/File:Light_rail_tracks_in_Franklin_July_2018.jpg | CC BY-SA 4.0 | Nick-D
+- uploads/queensland__chermside.jpg | https://commons.wikimedia.org/wiki/File:Clouds,_Chermside_Apartments,_Thomas_St_Chermside_IMGP5071.jpg | CC BY-SA 4.0 | John Robert McPherson
+- uploads/queensland__maroochydore.jpg | https://commons.wikimedia.org/wiki/File:Maroochydore_seen_across_South_Maroochy_River,_Queensland_01.jpg | CC BY-SA 4.0 | Chris Olszewski
+- uploads/queensland__southport.jpg | https://commons.wikimedia.org/wiki/File:Foreshore_at_Southport_Broadwater_Parklands,_Southport,_Queensland.jpg | CC0 | Shiftchange
+- uploads/queensland__surfers-paradise.jpg | https://commons.wikimedia.org/wiki/File:Surfers_Paradise_skyline_in_August_2021,_01.jpg | CC BY-SA 4.0 | Kgbo
+- uploads/queensland__toowoomba.jpg | https://commons.wikimedia.org/wiki/File:View_from_picnic_point_lookout_Toowoomba_-_1.jpg | CC BY-SA 3.0 | Misaochan2
+- uploads/queensland__townsville.jpg | https://commons.wikimedia.org/wiki/File:View_from_Castle_Hill_Lookout,_Townsville,_2023,_18.jpg | CC BY-SA 4.0 | Kgbo
