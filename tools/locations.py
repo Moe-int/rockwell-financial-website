@@ -52,7 +52,7 @@ def render(l, depth):
            {"@type":"WebPage","name":l["title"],"url":url,"inLanguage":"en-AU","dateModified":upd,"author":{"@type":"Person","name":"Moudi El Houli","url":BASE+"about/"}}]
     if faq: graph.append({"@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in faq]})
     ld={"@context":"https://schema.org","@graph":graph}
-    crumb_html="".join(f'<a href="{pre}{u}">{esc(n)}</a><span>/</span>' for n,u in crumbs)
+    crumb_html="".join(f'<a href="{pre}{u}">{esc(n)}</a><span>/</span>' for n,u in crumbs)+f'<span style="opacity:.7">{esc(l["name"])}</span>'
     side_links="".join(f'<a href="{pre}{c["path"]}/">{esc(c["name"])}</a>' for c in (kids or sibs)[:12]) or f'<a href="{pre}property-investment/">All locations</a>'
     t=tpl.replace('data-base="../"',f'data-base="{pre}"')
     t=re.sub(r'(href|src|action)="\.\./', lambda m: f'{m.group(1)}="{pre}', t)
