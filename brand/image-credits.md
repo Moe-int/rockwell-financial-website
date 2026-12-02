@@ -174,3 +174,6 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/new-south-wales__parramatta.jpg | https://commons.wikimedia.org/wiki/File:Parramatta_Skyline_2019.jpg | CC BY-SA 4.0 | ImPrettyGood
 - uploads/queensland__ipswich.jpg | https://commons.wikimedia.org/wiki/File:Bank_of_Australasia,_Ipswich_and_Old_Ipswich_Town_Hall,_Queensland,_Australia.jpg | CC BY-SA 4.0 | Kgbo
 - uploads/queensland__springfield-lakes.jpg | https://commons.wikimedia.org/wiki/File:View_of_Springfield_Lakes_from_Marsdenia_Lookout,_Springfield_Lakes,_2021.jpg | CC BY 4.0 | Kerry Raymond
+- uploads/new-south-wales__bankstown.jpg | https://commons.wikimedia.org/wiki/File:Bankstown_metro_entrance.jpg | CC BY 4.0 | JGWhata
+- uploads/new-south-wales__bondi.jpg | https://commons.wikimedia.org/wiki/File:Bondi_from_above.jpg | CC BY-SA 4.0 | Nick Ang
+- uploads/new-south-wales__castle-hill.jpg | https://commons.wikimedia.org/wiki/File:(1)Castle_Hill_apartments.jpg | CC BY-SA 4.0 | Sardaka
