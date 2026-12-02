@@ -1,0 +1,38 @@
+# Rebuilds an article branch before it is published.
+# Triggered by the "Rockwell article approvals" Apps Script (email approval flow):
+# brings in the latest main, regenerates article pages, listings and sitemap from
+# content/articles/*.json with tools/publish.py, and pushes back to the branch.
+name: Build article branch
+run-name: Build ${{ inputs.branch }}
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: Article branch to rebuild (article/...)
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: build-${{ inputs.branch }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch }}
+          fetch-depth: 0
+      - name: Merge latest main and rebuild pages
+        env:
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          case "$BRANCH" in article/*) ;; *) echo "Refusing to build non-article branch $BRANCH"; exit 1;; esac
+          git config user.name "rockwell-article-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git merge --no-edit -X theirs origin/main
+          python3 tools/publish.py
+          git add -A
+          git diff --cached --quiet || git commit -m "Rebuild article pages"
+          git push origin "HEAD:$BRANCH"
