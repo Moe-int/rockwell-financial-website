@@ -198,3 +198,8 @@ Sources are Wikimedia Commons files; CC0 items need no attribution, CC BY / CC B
 - uploads/northern-territory__palmerston.jpg | https://commons.wikimedia.org/wiki/File:Palmerston_War_Memorial_Park,_October_2025_01.jpg | CC BY-SA 4.0 | DaHuzyBru
 - uploads/new-south-wales__chatswood.jpg | https://commons.wikimedia.org/wiki/File:Chatswood_Skyline,_September_2021.jpg | CC BY 2.0 | Andrew Harvey
 - uploads/new-south-wales__hurstville.jpg | https://commons.wikimedia.org/wiki/File:Hurstville_Apartments.JPG | CC BY-SA 3.0 | J Bar
+- uploads/western-australia__armadale.jpg | https://commons.wikimedia.org/wiki/File:Armadale_District_Hall,_November_2021_07.jpg | CC BY-SA 4.0 | Calistemon
+- uploads/western-australia__baldivis.jpg | https://commons.wikimedia.org/wiki/File:Baldivis,_Western_Australia,_seen_from_Tamworth_Hill,_January_2021.jpg | CC BY-SA 4.0 | Calistemon
+- uploads/western-australia__cannington.jpg | https://commons.wikimedia.org/wiki/File:Cannington_-_Bella_Vita_apartments_from_Cecil.jpg | CC BY 4.0 | Orderinchaos
+- uploads/western-australia__ellenbrook.jpg | https://commons.wikimedia.org/wiki/File:Ellenbrook_Station,_Western_Australia,_December_2024_01.jpg | CC0 | Steelkamp
+- uploads/western-australia__scarborough.jpg | https://commons.wikimedia.org/wiki/File:AUS_Perth,_Stirling,_Scarborough_Beach_025.jpg | CC BY 4.0 | -wuppertaler
