@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-30T18:20:06",
+ "generated": "2026-12-07T18:37:44",
  "site": "https://rockwellfinancial.com.au/",
  "period": {
-  "start": "2026-11-01",
-  "end": "2026-11-28"
+  "start": "2026-11-08",
+  "end": "2026-12-05"
  },
  "totals": {
-  "clicks": 18,
-  "impressions": 649,
-  "ctr": 0.0277,
-  "position": 48.2219
+  "clicks": 30,
+  "impressions": 3194,
+  "ctr": 0.0094,
+  "position": 26.542
  },
  "queries": [
   {
@@ -17,98 +17,679 @@
    "clicks": 10,
    "impressions": 17,
    "ctr": 0.5882,
-   "position": 2.3
+   "position": 2.9
+  },
+  {
+   "query": "darwin property market forecast 2027",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 7.2
+  },
+  {
+   "query": "house prices townsville",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 1,
+   "position": 41
   },
   {
    "query": "rockwell finance",
-   "clicks": 2,
-   "impressions": 25,
-   "ctr": 0.08,
-   "position": 5.4
+   "clicks": 1,
+   "impressions": 34,
+   "ctr": 0.0294,
+   "position": 9.1
+  },
+  {
+   "query": "(intitle:\"rockwell automation\" or intitle:rockwell or \"rockwell automation\" or rockwell) -\"stock price\" -\"investor relations\" -\"financial results\" site:.com.au",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "10 years",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "1st mortgage investment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "500,000",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "query": "650 000",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "8 bates street dickson",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "8 bates street dickson act 2602",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 45.8
   },
   {
    "query": "about property investment",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 55
+   "position": 56.5
   },
   {
-   "query": "australia 2026 federal budget negative gearing changes",
+   "query": "adelaide property investing",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 92
+   "position": 57
   },
   {
-   "query": "australia population 2026",
+   "query": "adelaide property market forecast",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 81
+   "position": 15
   },
   {
-   "query": "building wealth in your 50s",
+   "query": "ahlei braddon",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "query": "apartment capital growth melbourne",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "apartment depreciation",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "apartment growth rate melbourne",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "query": "are median property prices in kingston act expected to rise in 2026?",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 91.5
+   "position": 2
+  },
+  {
+   "query": "armadale",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "armadale property market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "armadale suburb profile",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 57.5
+  },
+  {
+   "query": "australia investment property tax deductions",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "query": "australian home equity investments",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 20.5
+  },
+  {
+   "query": "australian property investment cash flow",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 57.3
+  },
+  {
+   "query": "average depreciation on investment property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "average house price geelong",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "baldivis",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "query": "baldivis median house price",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 37.5
+  },
+  {
+   "query": "baldivis population 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "baldivis property growth",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25.5
+  },
+  {
+   "query": "baldivis property market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "query": "baldivis suburb profile",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "query": "ballarat growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "ballarat property market 2018",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "query": "ballarat?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "bankstown property market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "query": "bendigo property market",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "query": "bendigo suburb profile",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 60.5
+  },
+  {
+   "query": "benefits of investment property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "benefits of negative gearing",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "best way to pay off a mortgage faster",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "best way to pay off home loan faster",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "query": "blacktown median house price",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "query": "blacktown?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "bondi median house price",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "query": "bondi property prices",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "bondi suburb profile",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 85
+  },
+  {
+   "query": "burnie property market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "query": "buy",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "query": "buy investment property with equity",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 86
+   "position": 34
   },
   {
-   "query": "buying an investment property with equity",
+   "query": "buying a house with equity",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 87
+   "position": 45
   },
   {
-   "query": "capital growth",
+   "query": "buying an investment property using equity",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 1,
    "ctr": 0,
-   "position": 33.5
+   "position": 6
   },
   {
-   "query": "capital growth investments",
+   "query": "buying first investment property",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 81.3
+  },
+  {
+   "query": "buying investment property bankstown",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "buying investment property in australia",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "query": "buying investment property ipswich",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "buying your first investment property",
    "clicks": 0,
    "impressions": 9,
    "ctr": 0,
-   "position": 37
+   "position": 78.6
   },
   {
-   "query": "capital growth investors",
+   "query": "can i use equity to buy a house",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 27.3
+   "position": 36
+  },
+  {
+   "query": "can you claim depreciation on pre 1987 property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "query": "canberra investment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "canberra property growth",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16.5
+  },
+  {
+   "query": "canberra property investment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "query": "capital gains tax property valuation canberra",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "capital gains tax queensland property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "capital growth brisbane",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "capital growth investment australia",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "capital growth melbourne",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22
   },
   {
    "query": "capital growth property",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 29.5
+   "position": 27
   },
   {
    "query": "capital growth rate",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 1,
    "ctr": 0,
-   "position": 38.8
+   "position": 78
   },
   {
-   "query": "cash flow vs capital growth",
+   "query": "capital growth vs rental yield",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 24
+   "position": 71
+  },
+  {
+   "query": "castle hill median house price",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "cento braddon",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "query": "cgt valuations northern territory",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "query": "chatswood median house price",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "chatswood property market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "query": "chermside",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "chermside average property price",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "query": "chermside rental growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "chermside rental yield",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "query": "chermside west rental growth",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 46.4
+  },
+  {
+   "query": "chermside west rental yield",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 52.5
+  },
+  {
+   "query": "claiming depreciation on investment property",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "craigieburn median house price",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "query": "craigieburn property market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "custom build homes vs buying established house pros cons (city: mandurah)",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "dandenong",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "dandenong median house price",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "query": "darwin cbd",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "darwin investment property",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "query": "darwin land valuations",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "query": "darwin median house price",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
+  },
+  {
+   "query": "darwin property market",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 18.8
+  },
+  {
+   "query": "darwin property market graph",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "query": "darwin property report",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "darwin real estate market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "query": "darwin suburb profile",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 81.5
   },
   {
    "query": "debt investing",
@@ -125,18 +706,214 @@
    "position": 69
   },
   {
-   "query": "equity for investment property",
+   "query": "denman prospect",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "query": "depreciation investment property",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 89
+   "position": 15
   },
   {
-   "query": "equity investment australia",
+   "query": "depreciation on investment property",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 23.6
+  },
+  {
+   "query": "depreciation schedule",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 78.3
+  },
+  {
+   "query": "depreciation schedule example",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 77.3
+  },
+  {
+   "query": "depreciation schedule for investment property",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "query": "depreciation schedule for rental property brisbane",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
+   "query": "depreciation schedule investment property",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 60.8
+  },
+  {
+   "query": "depreciation schedule ndis property",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 45.1
+  },
+  {
+   "query": "depreciation schedule strata apartment sydney",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 81
+  },
+  {
+   "query": "depreciation schedule townhouse",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "query": "depreciation schedules",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 90.3
+  },
+  {
+   "query": "depreciation schedules canberra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
+  },
+  {
+   "query": "depreciation schedules for rental property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "does equity increase borrowing power",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "query": "does rental income affect pension",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "query": "elizabeth property market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "query": "elizabeth s.a",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "query": "equity for investment property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "query": "equity in property",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "query": "equity investment australia",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "query": "equity loan australia",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "examples of good debt",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "query": "explain negative gearing",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "query": "fannie bay",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "fannie bay postcode",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 39.5
+  },
+  {
+   "query": "fastest way to pay off home loan",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "query": "fastest way to pay off mortgage",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "query": "fifo property investment adelaide",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "query": "financial advice property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 86
   },
   {
    "query": "financial advice property investment",
@@ -146,11 +923,25 @@
    "position": 84
   },
   {
-   "query": "financial health monitoring lenders",
+   "query": "financial advisor for property investment",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 19
+   "position": 82
+  },
+  {
+   "query": "financial advisor property investment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
+  },
+  {
+   "query": "financial advisor rockingham",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
   },
   {
    "query": "financial planner property investment",
@@ -160,74 +951,760 @@
    "position": 89.5
   },
   {
-   "query": "fixed return real estate investment",
+   "query": "financial real estate",
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 1,
    "ctr": 0,
-   "position": 69.1
+   "position": 42
   },
   {
-   "query": "good debt",
+   "query": "first investment property in australia",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 1,
    "ctr": 0,
-   "position": 76.8
+   "position": 87
   },
   {
-   "query": "good debt example",
+   "query": "first mortgage investments",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "first time property investment australia",
    "clicks": 0,
    "impressions": 3,
    "ctr": 0,
    "position": 82.7
   },
   {
-   "query": "how does equity work when buying a house",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 79
-  },
-  {
-   "query": "how is real estate an investment",
+   "query": "first time property investor australia",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 71
   },
   {
-   "query": "how to buy investment property with equity",
+   "query": "first-time property investor australia",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 88
+   "position": 64
   },
   {
-   "query": "how to make money from property",
+   "query": "five years",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 59
+   "position": 3
   },
   {
-   "query": "how to retire by 40",
+   "query": "fixed return real estate investment",
+   "clicks": 0,
+   "impressions": 45,
+   "ctr": 0,
+   "position": 72.3
+  },
+  {
+   "query": "footscray housing",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "footscray median house price",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 54.5
+  },
+  {
+   "query": "footscray suburb profile",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 70
+  },
+  {
+   "query": "frankston house price growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "frankston house prices",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "query": "frankston median house price",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "fremantle",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "fremantle property valuation",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "geelong growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "query": "geelong growth areas",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "geelong growth rate",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "query": "geelong house price growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "query": "geelong house price growth 2017",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "query": "geelong housing market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "geelong investment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "query": "geelong investment property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "geelong property growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "query": "geelong property investment",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "query": "geelong property prices",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "query": "geelong real estate market",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 14.5
+  },
+  {
+   "query": "geelong suburb profile",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
+  },
+  {
+   "query": "glenorchy suburb profile",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "query": "good debt",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 66.7
+  },
+  {
+   "query": "good debt example",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 78.2
+  },
+  {
+   "query": "gross rental value",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "have median house prices in kingston act gone up this year?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "have property values increased in gungahlin act?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "high growth investment adelaide",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "query": "high growth investment options adelaide",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 38.5
+  },
+  {
+   "query": "high growth investment options perth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "high growth return investments perth",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 52.7
+  },
+  {
+   "query": "high income property investment",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 49.3
+  },
+  {
+   "query": "high networth investing perth",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "query": "high yield property investment",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "high-growth investments perth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "hobart average house price",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "hobart growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "query": "hobart house price growth",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "hobart house prices",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "hobart median house price",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 63.5
+  },
+  {
+   "query": "hobart property growth",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "hobart property market",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 15.1
+  },
+  {
+   "query": "hobart real estate growth",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "query": "hobart real estate market",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 11.8
+  },
+  {
+   "query": "hobart rental market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "home equity investment fund",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "query": "home equity loan for investment property",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 34.5
+  },
+  {
+   "query": "home equity unit trusts",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "query": "house depreciation schedule",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 69.5
+  },
+  {
+   "query": "house equity",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "query": "house prices mandurah",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "house prices toowoomba",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "housing trust noarlunga",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "how about midland",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "how about parramatta",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "how do the top apartments in sydney hills compare for long-term ownership?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "how do you use your tax to pay off your mortgage in australia",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "query": "how does byford compare with nearby suburbs?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "how does equity work",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "query": "how does negative gearing work",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 60.2
+  },
+  {
+   "query": "how early will i pay off my mortgage",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 68
   },
   {
-   "query": "how to use equity to buy an investment property",
+   "query": "how is real estate an investment",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 69.5
+  },
+  {
+   "query": "how long does it take to pay off a mortgage",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 69
+   "position": 64
   },
   {
-   "query": "how to use equity to buy investment property",
+   "query": "how long is a depreciation schedule valid",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "query": "how long to pay mortgage off",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "how long to pay off a mortgage",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "query": "how many properties to retire",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 75
+  },
+  {
+   "query": "how much is my house worth fremantle",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "how property investment works",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 48.2
+  },
+  {
+   "query": "how quick can i pay off my mortgage",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 66.5
+  },
+  {
+   "query": "how to buy an investment property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "how to buy your first investment property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "how to invest in property in australia",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "query": "how to make money from property",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "how to make money in property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "how to pay down mortgage quicker",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 65.7
+  },
+  {
+   "query": "how to pay house off faster",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
+  },
+  {
+   "query": "how to pay off 400k mortgage in 5 years",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 70
+  },
+  {
+   "query": "how to pay off a mortgage in 10 years",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "query": "how to pay off home mortgage faster",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "how to pay off house faster",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "how to pay off mortgage early",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "query": "how to pay off mortgage faster",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 43.5
+  },
+  {
+   "query": "how to pay off mortgage in 10 years",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "query": "how to pay off mortgage in 7 years",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 79.5
+  },
+  {
+   "query": "how to pay off my mortgage quicker",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "how to pay off your home loan faster",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "how to pay off your mortgage early",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "how to pay off your mortgage faster",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "how to pay off your mortgage in 7 years",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 62.4
+  },
+  {
+   "query": "how to pay your mortgage off sooner",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "how to read depreciation schedule",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "query": "how to start investing in property",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "how to use equity in house",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "query": "how to use tax to pay mortgage",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "query": "hurstville median house price",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 47.7
+  },
+  {
+   "query": "hurstville suburb profile",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "query": "in house asset rules",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 63.5
+  },
+  {
+   "query": "in-house asset rules",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "income from property australia",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 46
   },
   {
    "query": "interest only investment loans",
@@ -246,9 +1723,9 @@
   {
    "query": "interest only loan for investment property",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 81.5
+   "position": 81
   },
   {
    "query": "interest only loan investment property",
@@ -267,436 +1744,23 @@
   {
    "query": "interest only loans for investment properties",
    "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 85.3
-  },
-  {
-   "query": "interest only vs principal and interest",
-   "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 90.1
-  },
-  {
-   "query": "interest only vs principal and interest on investment property",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 72
-  },
-  {
-   "query": "interest-only investment loans",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 98.7
-  },
-  {
-   "query": "investing with real estate",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 73
-  },
-  {
-   "query": "investment good",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 60
-  },
-  {
-   "query": "investment loans interest only",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 95
-  },
-  {
-   "query": "investment property interest only",
-   "clicks": 0,
-   "impressions": 2,
+   "impressions": 11,
    "ctr": 0,
    "position": 84.5
   },
   {
-   "query": "investment property loan interest only",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 85
-  },
-  {
-   "query": "investor interest only loan",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 90.5
-  },
-  {
-   "query": "is there any benefit to waiting for lower mortgage rates?",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "is this a reputable company?",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "melbourne property market trends 2024",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 49
-  },
-  {
-   "query": "mortgage reduction",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 35
-  },
-  {
-   "query": "morwell property growth",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 22.5
-  },
-  {
-   "query": "number 1",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "over 50s money",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 88
-  },
-  {
-   "query": "over leverage meaning",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "over leveraged",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "over leveraged meaning",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "overleverage",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "principal and interest vs interest only",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 85.1
-  },
-  {
-   "query": "property debt fund australia",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 77
-  },
-  {
-   "query": "property investment returns",
-   "clicks": 0,
-   "impressions": 26,
-   "ctr": 0,
-   "position": 58.1
-  },
-  {
-   "query": "property investments",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 53
-  },
-  {
-   "query": "property investor cash flow australia",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 80
-  },
-  {
-   "query": "property wealth creation",
-   "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 54.2
-  },
-  {
-   "query": "property wealth management",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 68.8
-  },
-  {
-   "query": "real estate debt",
-   "clicks": 0,
-   "impressions": 27,
-   "ctr": 0,
-   "position": 83.5
-  },
-  {
-   "query": "real estate financial advice",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 42
-  },
-  {
-   "query": "real estate investing for cash flow",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 73
-  },
-  {
-   "query": "real estate investment",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 58.8
-  },
-  {
-   "query": "real estate market melbourne",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 28
-  },
-  {
-   "query": "realestateinvestment",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 45
-  },
-  {
-   "query": "retirement planning elwood",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 32.5
-  },
-  {
-   "query": "rockbank property growth",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "rocket financial",
-   "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 78.5
-  },
-  {
-   "query": "rockwall finance",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 5.7
-  },
-  {
-   "query": "rockwell financial group",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 29.2
-  },
-  {
-   "query": "rockwell property",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "query": "the rockwell financial group",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "query": "use equity to buy investment property",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 84
-  },
-  {
-   "query": "using equity as a deposit",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 98
-  },
-  {
-   "query": "using equity to buy a house",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 85
-  },
-  {
-   "query": "using equity to buy an investment property",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 90
-  },
-  {
-   "query": "using equity to buy house",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 79
-  },
-  {
-   "query": "using equity to buy investment property",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 88.5
-  },
-  {
-   "query": "using equity to buy investment property sydney",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 54
-  },
-  {
-   "query": "using equity to purchase investment property",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 83
-  },
-  {
-   "query": "using equity to purchase property",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 83
-  },
-  {
-   "query": "using home equity for investment properties",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 99
-  },
-  {
-   "query": "wealth creation property",
+   "query": "interest only vs principal and interest",
    "clicks": 0,
    "impressions": 6,
    "ctr": 0,
-   "position": 50.5
+   "position": 90.3
   },
   {
-   "query": "wealth creation property investment",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 48.5
-  },
-  {
-   "query": "wealth creation through property",
-   "clicks": 0,
-   "impressions": 33,
-   "ctr": 0,
-   "position": 41.3
-  },
-  {
-   "query": "wealth creation through property investment",
+   "query": "interest only vs principal and interest on investment property",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 36
-  },
-  {
-   "query": "what debt is good debt",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 71.5
-  },
-  {
-   "query": "what is australia's most liveable city according to the global liveability report?",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "what is capital growth",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 23.7
-  },
-  {
-   "query": "what is capital growth in investment",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 27.3
-  },
-  {
-   "query": "what is capital growth in property",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 23
-  },
-  {
-   "query": "what is good debt",
-   "clicks": 0,
-   "impressions": 55,
-   "ctr": 0,
-   "position": 80.0
-  },
-  {
-   "query": "what is p&i repayment",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 80
+   "position": 40.5
   }
  ],
  "pages": [
@@ -705,7 +1769,14 @@
    "clicks": 17,
    "impressions": 104,
    "ctr": 0.1635,
-   "position": 15.9
+   "position": 16.0
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/",
+   "clicks": 2,
+   "impressions": 94,
+   "ctr": 0.0213,
+   "position": 9.7
   },
   {
    "page": "https://rockwellfinancial.com.au/melbourne-best-city-world-2026-property-investment/",
@@ -715,39 +1786,123 @@
    "position": 5
   },
   {
-   "page": "https://rockwellfinancial.com.au/a-glimmer-of-hope-for-renters/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/penrith/",
+   "clicks": 1,
+   "impressions": 9,
+   "ctr": 0.1111,
+   "position": 4.8
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/",
+   "clicks": 1,
+   "impressions": 25,
+   "ctr": 0.04,
+   "position": 15.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/",
+   "clicks": 1,
+   "impressions": 35,
+   "ctr": 0.0286,
+   "position": 20.0
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/townsville/",
+   "clicks": 1,
+   "impressions": 19,
+   "ctr": 0.0526,
+   "position": 9.4
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/",
+   "clicks": 1,
+   "impressions": 74,
+   "ctr": 0.0135,
+   "position": 17.9
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/mount-barker/",
+   "clicks": 1,
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 7.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 1,
+   "impressions": 52,
+   "ctr": 0.0192,
+   "position": 15.1
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/",
+   "clicks": 1,
+   "impressions": 108,
+   "ctr": 0.0093,
+   "position": 20.1
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/rentvesting-explained-australia/",
+   "clicks": 1,
+   "impressions": 64,
+   "ctr": 0.0156,
+   "position": 54.2
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/services/",
+   "clicks": 1,
+   "impressions": 21,
+   "ctr": 0.0476,
+   "position": 7.0
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/services/property-investment/",
+   "clicks": 1,
+   "impressions": 21,
+   "ctr": 0.0476,
+   "position": 57.9
   },
   {
    "page": "https://rockwellfinancial.com.au/about/",
    "clicks": 0,
-   "impressions": 36,
+   "impressions": 38,
    "ctr": 0,
-   "position": 4.6
+   "position": 11.5
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/anz-scraps-too-pessimistic-house-price-call/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/australia-housing-supply-crisis-property-investors-2026/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 31.5
   },
   {
    "page": "https://rockwellfinancial.com.au/australia-population-growth-property-demand-2026/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 3,
    "ctr": 0,
-   "position": 36.1
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/australian-property-market-explained/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
+   "position": 8.3
   },
   {
    "page": "https://rockwellfinancial.com.au/book/",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 9,
    "ctr": 0,
-   "position": 3.6
+   "position": 12.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/borrowing-capacity-investors-australia/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 20.3
   },
   {
    "page": "https://rockwellfinancial.com.au/build-to-rent-australia-investment-2026/",
@@ -766,16 +1921,23 @@
   {
    "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 5,
    "ctr": 0,
-   "position": 28.7
+   "position": 23.8
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/capital-growth-vs-rental-yield/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 60.2
   },
   {
    "page": "https://rockwellfinancial.com.au/contact/",
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 33,
    "ctr": 0,
-   "position": 22.8
+   "position": 35.2
   },
   {
    "page": "https://rockwellfinancial.com.au/corelogic-five-things-to-know-about-migration-and-the-housing-market/",
@@ -785,321 +1947,1340 @@
    "position": 2
   },
   {
-   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
    "clicks": 0,
-   "impressions": 107,
+   "impressions": 30,
    "ctr": 0,
-   "position": 76.7
+   "position": 74.1
   },
   {
-   "page": "https://rockwellfinancial.com.au/home",
+   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 110,
    "ctr": 0,
-   "position": 8
+   "position": 72.6
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 70,
+   "ctr": 0,
+   "position": 20.7
   },
   {
    "page": "https://rockwellfinancial.com.au/hospital-boom-property-markets-australia-2026/",
    "clicks": 0,
    "impressions": 6,
    "ctr": 0,
-   "position": 6
+   "position": 10.5
   },
   {
    "page": "https://rockwellfinancial.com.au/how-we-work/",
    "clicks": 0,
    "impressions": 14,
    "ctr": 0,
-   "position": 6.8
+   "position": 8.7
   },
   {
    "page": "https://rockwellfinancial.com.au/insights/",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 4,
    "ctr": 0,
-   "position": 5.3
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/insights/page/2/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 13
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/insights/page/5/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 10
+   "position": 7.5
   },
   {
    "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
    "clicks": 0,
-   "impressions": 95,
+   "impressions": 116,
    "ctr": 0,
-   "position": 76.6
+   "position": 69.6
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/interest-only-vs-principal-and-interest-investors/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 5.9
   },
   {
    "page": "https://rockwellfinancial.com.au/interest-rate-trap-property-australia/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 7
+   "position": 27.6
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/investment-property-tax-deductions-australia/",
+   "clicks": 0,
+   "impressions": 79,
+   "ctr": 0,
+   "position": 42.5
   },
   {
    "page": "https://rockwellfinancial.com.au/melbournes-2024-mid-year-housing-market-update/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 34
+   "position": 51
   },
   {
    "page": "https://rockwellfinancial.com.au/most-liveable-cities-australia-2026/",
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 27,
    "ctr": 0,
    "position": 8.3
   },
   {
-   "page": "https://rockwellfinancial.com.au/negative-gearing-new-builds-australia-2027/",
+   "page": "https://rockwellfinancial.com.au/negative-gearing-explained-australia/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 162,
    "ctr": 0,
-   "position": 86.5
+   "position": 16.5
   },
   {
    "page": "https://rockwellfinancial.com.au/new-build-definition-negative-gearing-australia/",
    "clicks": 0,
-   "impressions": 8,
+   "impressions": 5,
    "ctr": 0,
-   "position": 8.2
+   "position": 7.8
   },
   {
    "page": "https://rockwellfinancial.com.au/new-home-construction-starts-australia-2026/",
    "clicks": 0,
    "impressions": 8,
    "ctr": 0,
-   "position": 8
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/nows-as-good-a-time-as-any-for-a-financial-health-check/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 19
+   "position": 12.6
   },
   {
    "page": "https://rockwellfinancial.com.au/over-leveraged-property-investment-australia/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 1,
    "ctr": 0,
-   "position": 4
+   "position": 2
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 76,
+   "ctr": 0,
+   "position": 45.2
   },
   {
    "page": "https://rockwellfinancial.com.au/privacy/",
    "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 131,
+   "ctr": 0,
+   "position": 51.0
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/",
+   "clicks": 0,
+   "impressions": 41,
+   "ctr": 0,
+   "position": 24.5
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/belconnen/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 6.4
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/braddon/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/bruce/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/denman-prospect/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 32.1
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/dickson/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 29.5
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/franklin/",
+   "clicks": 0,
    "impressions": 6,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/greenway/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 4.4
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/gungahlin/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 5.2
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/kingston/",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 3.2
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/phillip/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 16.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 21.8
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/bankstown/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 17.6
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/blacktown/",
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/bondi/",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 17.1
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/campbelltown/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/castle-hill/",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/chatswood/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/hurstville/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 27.4
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/liverpool/",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 24.9
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/parramatta/",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 22.9
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/alice-springs/",
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 34,
+   "ctr": 0,
+   "position": 20.0
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/fannie-bay/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 14.9
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/katherine/",
+   "clicks": 0,
+   "impressions": 3,
    "ctr": 0,
    "position": 2.3
   },
   {
-   "page": "https://rockwellfinancial.com.au/services/",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/nightcliff/",
    "clicks": 0,
-   "impressions": 24,
+   "impressions": 8,
    "ctr": 0,
-   "position": 4.1
+   "position": 5.1
   },
   {
-   "page": "https://rockwellfinancial.com.au/services/mortgage-reduction/",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/palmerston/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 11,
    "ctr": 0,
-   "position": 9.1
+   "position": 10.4
   },
   {
-   "page": "https://rockwellfinancial.com.au/services/property-investment/",
-   "clicks": 0,
-   "impressions": 13,
-   "ctr": 0,
-   "position": 51.9
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/services/retirement-planning/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 64.5
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/services/tax-savings/",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/parap/",
    "clicks": 0,
    "impressions": 7,
    "ctr": 0,
-   "position": 13.3
+   "position": 14.7
   },
   {
-   "page": "https://rockwellfinancial.com.au/services/wealth-creation/",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/zuccoli/",
    "clicks": 0,
-   "impressions": 64,
+   "impressions": 10,
    "ctr": 0,
-   "position": 43.7
+   "position": 4.8
   },
   {
-   "page": "https://rockwellfinancial.com.au/the-rise-and-rise-of-melbourne-residential-property/",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/carindale/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 3.9
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/chermside/",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 25.8
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/ipswich/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 22.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/logan-central/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 11.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/maroochydore/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 10.6
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/southport/",
+   "clicks": 0,
+   "impressions": 23,
+   "ctr": 0,
+   "position": 7.1
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/springfield-lakes/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 18.7
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/surfers-paradise/",
+   "clicks": 0,
+   "impressions": 34,
+   "ctr": 0,
+   "position": 3.8
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/toowoomba/",
+   "clicks": 0,
+   "impressions": 108,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/elizabeth/",
    "clicks": 0,
    "impressions": 5,
+   "ctr": 0,
+   "position": 23.6
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/gawler/",
+   "clicks": 0,
+   "impressions": 13,
    "ctr": 0,
    "position": 18
   },
   {
-   "page": "https://rockwellfinancial.com.au/thinking-about-retirement-australia-40s-50s/",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/glenelg/",
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 14,
    "ctr": 0,
-   "position": 36.8
+   "position": 3.2
   },
   {
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 89,
-   "ctr": 0,
-   "position": 58.7
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 23,
-   "ctr": 0,
-   "position": 83.9
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/what-is-equity-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 6.7
-  },
-  {
-   "page": "https://rockwellfinancial.com.au/where-to-invest-in-property-australia-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  }
- ],
- "query_page": [
-  {
-   "query": "rockwell financial",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 10,
-   "impressions": 17,
-   "ctr": 0.5882,
-   "position": 2.3
-  },
-  {
-   "query": "rockwell finance",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 2,
-   "impressions": 25,
-   "ctr": 0.08,
-   "position": 5.4
-  },
-  {
-   "query": "about property investment",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 55
-  },
-  {
-   "query": "australia 2026 federal budget negative gearing changes",
-   "page": "https://rockwellfinancial.com.au/negative-gearing-new-builds-australia-2027/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 92
-  },
-  {
-   "query": "australia population 2026",
-   "page": "https://rockwellfinancial.com.au/australia-population-growth-property-demand-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 81
-  },
-  {
-   "query": "building wealth in your 50s",
-   "page": "https://rockwellfinancial.com.au/thinking-about-retirement-australia-40s-50s/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 91.5
-  },
-  {
-   "query": "buy investment property with equity",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 86
-  },
-  {
-   "query": "buying an investment property with equity",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 87
-  },
-  {
-   "query": "capital growth",
-   "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/marion/",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
-   "position": 33.5
+   "position": 8
   },
   {
-   "query": "capital growth investments",
-   "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/mawson-lakes/",
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 4,
    "ctr": 0,
-   "position": 37
+   "position": 49.5
   },
   {
-   "query": "capital growth investors",
-   "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/modbury/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 14.5
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/noarlunga-centre/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/prospect/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 15.3
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/salisbury/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/bellerive/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/burnie/",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/devonport/",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 10.8
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/glenorchy/",
    "clicks": 0,
    "impressions": 3,
    "ctr": 0,
    "position": 27.3
   },
   {
-   "query": "capital growth property",
-   "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/kingston/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 17.2
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/launceston/",
+   "clicks": 0,
+   "impressions": 31,
+   "ctr": 0,
+   "position": 14.2
+  },
+  {
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/new-town/",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 10.7
+  }
+ ],
+ "query_page": [
+  {
+   "query": "rockwell financial",
+   "page": "https://rockwellfinancial.com.au/",
+   "clicks": 9,
+   "impressions": 16,
+   "ctr": 0.5625,
+   "position": 2.8
+  },
+  {
+   "query": "darwin property market forecast 2027",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 7.2
+  },
+  {
+   "query": "house prices townsville",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/townsville/",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 1,
+   "position": 41
+  },
+  {
+   "query": "rockwell finance",
+   "page": "https://rockwellfinancial.com.au/",
+   "clicks": 1,
+   "impressions": 29,
+   "ctr": 0.0345,
+   "position": 4.9
+  },
+  {
+   "query": "rockwell financial",
+   "page": "https://rockwellfinancial.com.au/services/",
+   "clicks": 1,
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 5.3
+  },
+  {
+   "query": "(intitle:\"rockwell automation\" or intitle:rockwell or \"rockwell automation\" or rockwell) -\"stock price\" -\"investor relations\" -\"financial results\" site:.com.au",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "(intitle:\"rockwell automation\" or intitle:rockwell or \"rockwell automation\" or rockwell) -\"stock price\" -\"investor relations\" -\"financial results\" site:.com.au",
+   "page": "https://rockwellfinancial.com.au/property-retirement-income-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "(intitle:\"rockwell automation\" or intitle:rockwell or \"rockwell automation\" or rockwell) -\"stock price\" -\"investor relations\" -\"financial results\" site:.com.au",
+   "page": "https://rockwellfinancial.com.au/smsf-property-investment-rules/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "10 years",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "1st mortgage investment",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "500,000",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "query": "650 000",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/rockingham/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "8 bates street dickson",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/dickson/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "8 bates street dickson act 2602",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/dickson/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 45.8
+  },
+  {
+   "query": "about property investment",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 29.5
+   "position": 56.5
   },
   {
-   "query": "capital growth rate",
+   "query": "adelaide property investing",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "adelaide property market forecast",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "query": "ahlei braddon",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/braddon/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "query": "apartment capital growth melbourne",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/melbourne/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "apartment depreciation",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "apartment growth rate melbourne",
+   "page": "https://rockwellfinancial.com.au/the-rise-and-rise-of-melbourne-residential-property/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "query": "are median property prices in kingston act expected to rise in 2026?",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/kingston/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "armadale",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/armadale/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "armadale property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/armadale/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "armadale suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/armadale/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 57.5
+  },
+  {
+   "query": "australia investment property tax deductions",
+   "page": "https://rockwellfinancial.com.au/investment-property-tax-deductions-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "query": "australian home equity investments",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 20.5
+  },
+  {
+   "query": "australian property investment cash flow",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 57.3
+  },
+  {
+   "query": "average depreciation on investment property",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "average house price geelong",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "baldivis",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/baldivis/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "query": "baldivis median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/baldivis/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 37.5
+  },
+  {
+   "query": "baldivis population 2026",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/baldivis/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "baldivis property growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/baldivis/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25.5
+  },
+  {
+   "query": "baldivis property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/baldivis/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "query": "baldivis suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/baldivis/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "query": "ballarat growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/ballarat/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "ballarat property market 2018",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/ballarat/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "query": "ballarat?",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/ballarat/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "bankstown property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/bankstown/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "query": "bendigo property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/bendigo/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "query": "bendigo suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/bendigo/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 60.5
+  },
+  {
+   "query": "benefits of investment property",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "benefits of negative gearing",
+   "page": "https://rockwellfinancial.com.au/negative-gearing-explained-australia/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "best way to pay off a mortgage faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "best way to pay off home loan faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "query": "blacktown median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/blacktown/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "query": "blacktown?",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/blacktown/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "bondi median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/bondi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "query": "bondi property prices",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/bondi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "bondi suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/bondi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 85
+  },
+  {
+   "query": "burnie property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/burnie/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "query": "buy",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/penrith/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "buy investment property with equity",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "query": "buying a house with equity",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "query": "buying an investment property using equity",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "query": "buying first investment property",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 81.3
+  },
+  {
+   "query": "buying investment property bankstown",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/bankstown/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "buying investment property in australia",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "query": "buying investment property ipswich",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/ipswich/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "buying your first investment property",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 78.6
+  },
+  {
+   "query": "can i use equity to buy a house",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "can you claim depreciation on pre 1987 property",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "query": "canberra investment",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "canberra property growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16.5
+  },
+  {
+   "query": "canberra property investment",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "query": "capital gains tax property valuation canberra",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "query": "capital gains tax queensland property",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "capital growth brisbane",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "capital growth investment australia",
    "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
-   "position": 38.8
+   "position": 23
   },
   {
-   "query": "cash flow vs capital growth",
+   "query": "capital growth melbourne",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/melbourne/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "query": "capital growth property",
    "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 24
+   "position": 27
+  },
+  {
+   "query": "capital growth rate",
+   "page": "https://rockwellfinancial.com.au/capital-growth-vs-rental-yield/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "query": "capital growth vs rental yield",
+   "page": "https://rockwellfinancial.com.au/capital-growth-vs-rental-yield/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "query": "castle hill median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/castle-hill/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "cento braddon",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/braddon/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "query": "cgt valuations northern territory",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "query": "chatswood median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/chatswood/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "chatswood property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/chatswood/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "query": "chermside",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/chermside/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "chermside average property price",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/chermside/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "query": "chermside rental growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/chermside/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "chermside rental yield",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/chermside/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "query": "chermside west rental growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/chermside/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 46.4
+  },
+  {
+   "query": "chermside west rental yield",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/chermside/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 52.5
+  },
+  {
+   "query": "claiming depreciation on investment property",
+   "page": "https://rockwellfinancial.com.au/investment-property-tax-deductions-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "craigieburn median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/craigieburn/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "query": "craigieburn property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/craigieburn/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "custom build homes vs buying established house pros cons (city: mandurah)",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/mandurah/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "dandenong",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/dandenong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "dandenong median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/dandenong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "query": "darwin cbd",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "darwin investment property",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "darwin investment property",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "darwin land valuations",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "query": "darwin median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
+  },
+  {
+   "query": "darwin property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "darwin property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "query": "darwin property market graph",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "query": "darwin property report",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "darwin real estate market",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "query": "darwin suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/darwin-city/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 81.5
   },
   {
    "query": "debt investing",
@@ -1118,20 +3299,244 @@
    "position": 69
   },
   {
-   "query": "equity for investment property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
+   "query": "denman prospect",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/denman-prospect/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "query": "depreciation investment property",
+   "page": "https://rockwellfinancial.com.au/investment-property-tax-deductions-australia/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 89
+   "position": 15
   },
   {
-   "query": "equity investment australia",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
+   "query": "depreciation on investment property",
+   "page": "https://rockwellfinancial.com.au/investment-property-tax-deductions-australia/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 23.6
+  },
+  {
+   "query": "depreciation schedule",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 78.3
+  },
+  {
+   "query": "depreciation schedule example",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 77.3
+  },
+  {
+   "query": "depreciation schedule for investment property",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "query": "depreciation schedule for rental property brisbane",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
+   "query": "depreciation schedule investment property",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 60.8
+  },
+  {
+   "query": "depreciation schedule ndis property",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 45.1
+  },
+  {
+   "query": "depreciation schedule strata apartment sydney",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 81
+  },
+  {
+   "query": "depreciation schedule townhouse",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "query": "depreciation schedules",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 90.3
+  },
+  {
+   "query": "depreciation schedules canberra",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
+  },
+  {
+   "query": "depreciation schedules for rental property",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "does equity increase borrowing power",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "query": "does rental income affect pension",
+   "page": "https://rockwellfinancial.com.au/property-retirement-income-australia/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "query": "elizabeth property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/elizabeth/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "query": "elizabeth s.a",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/elizabeth/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "query": "equity for investment property",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "query": "equity in property",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "query": "equity investment australia",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "query": "equity loan australia",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "query": "examples of good debt",
+   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "query": "explain negative gearing",
+   "page": "https://rockwellfinancial.com.au/negative-gearing-explained-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "query": "fannie bay",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/fannie-bay/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "fannie bay postcode",
+   "page": "https://rockwellfinancial.com.au/property-investment/northern-territory/fannie-bay/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 39.5
+  },
+  {
+   "query": "fastest way to pay off home loan",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "query": "fastest way to pay off mortgage",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "query": "fifo property investment adelaide",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "query": "financial advice property",
+   "page": "https://rockwellfinancial.com.au/services/property-investment/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 86
   },
   {
    "query": "financial advice property investment",
@@ -1142,12 +3547,28 @@
    "position": 84
   },
   {
-   "query": "financial health monitoring lenders",
-   "page": "https://rockwellfinancial.com.au/nows-as-good-a-time-as-any-for-a-financial-health-check/",
+   "query": "financial advisor for property investment",
+   "page": "https://rockwellfinancial.com.au/services/property-investment/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 19
+   "position": 82
+  },
+  {
+   "query": "financial advisor property investment",
+   "page": "https://rockwellfinancial.com.au/services/property-investment/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
+  },
+  {
+   "query": "financial advisor rockingham",
+   "page": "https://rockwellfinancial.com.au/about/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
   },
   {
    "query": "financial planner property investment",
@@ -1158,12 +3579,244 @@
    "position": 89.5
   },
   {
+   "query": "financial real estate",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "first investment property in australia",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 87
+  },
+  {
+   "query": "first mortgage investments",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "first time property investment australia",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 82.7
+  },
+  {
+   "query": "first time property investor australia",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "query": "first-time property investor australia",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "five years",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/mandurah/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "fixed return real estate investment",
    "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 45,
    "ctr": 0,
-   "position": 69.1
+   "position": 72.3
+  },
+  {
+   "query": "footscray housing",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/footscray/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "footscray median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/footscray/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 54.5
+  },
+  {
+   "query": "footscray suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/footscray/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 70
+  },
+  {
+   "query": "frankston house price growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/frankston/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "frankston house prices",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/frankston/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "query": "frankston median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/frankston/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "query": "fremantle",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/fremantle/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "query": "fremantle property valuation",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/fremantle/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "geelong growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "query": "geelong growth areas",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "geelong growth rate",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "query": "geelong house price growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "query": "geelong house price growth 2017",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "query": "geelong housing market",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "geelong investment",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "query": "geelong investment property",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "geelong property growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "query": "geelong property investment",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "query": "geelong property prices",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "query": "geelong real estate market",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 14.5
+  },
+  {
+   "query": "geelong suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/victoria/geelong/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
+  },
+  {
+   "query": "glenorchy suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/glenorchy/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
   },
   {
    "query": "good debt",
@@ -1171,71 +3824,631 @@
    "clicks": 0,
    "impressions": 6,
    "ctr": 0,
-   "position": 76.8
+   "position": 66.7
   },
   {
    "query": "good debt example",
    "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
    "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 78.2
+  },
+  {
+   "query": "gross rental value",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "have median house prices in kingston act gone up this year?",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/kingston/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "have property values increased in gungahlin act?",
+   "page": "https://rockwellfinancial.com.au/property-investment/australian-capital-territory/gungahlin/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "high growth investment adelaide",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "query": "high growth investment options adelaide",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 38.5
+  },
+  {
+   "query": "high growth investment options perth",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "query": "high growth return investments perth",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/",
+   "clicks": 0,
    "impressions": 3,
    "ctr": 0,
-   "position": 82.7
+   "position": 52.7
   },
   {
-   "query": "how does equity work when buying a house",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
+   "query": "high income property investment",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 79
+   "position": 49.3
   },
   {
-   "query": "how is real estate an investment",
+   "query": "high networth investing perth",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "query": "high yield property investment",
    "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 71
+   "position": 60
   },
   {
-   "query": "how to buy investment property with equity",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
+   "query": "high-growth investments perth",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 88
+   "position": 42
   },
   {
-   "query": "how to make money from property",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "query": "hobart average house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 59
+   "position": 11
   },
   {
-   "query": "how to retire by 40",
-   "page": "https://rockwellfinancial.com.au/thinking-about-retirement-australia-40s-50s/",
+   "query": "hobart growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "query": "hobart house price growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "query": "hobart house prices",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "hobart median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 63.5
+  },
+  {
+   "query": "hobart property growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "hobart property market",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 15.1
+  },
+  {
+   "query": "hobart real estate growth",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "query": "hobart real estate market",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 11.8
+  },
+  {
+   "query": "hobart rental market",
+   "page": "https://rockwellfinancial.com.au/property-investment/tasmania/hobart/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "query": "home equity investment fund",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "query": "home equity loan for investment property",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 34.5
+  },
+  {
+   "query": "home equity unit trusts",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "query": "house depreciation schedule",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 69.5
+  },
+  {
+   "query": "house equity",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "query": "house prices mandurah",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/mandurah/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "query": "house prices toowoomba",
+   "page": "https://rockwellfinancial.com.au/property-investment/queensland/toowoomba/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "housing trust noarlunga",
+   "page": "https://rockwellfinancial.com.au/property-investment/south-australia/noarlunga-centre/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "how about midland",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "query": "how about midland",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/midland/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "query": "how about parramatta",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/parramatta/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "how do the top apartments in sydney hills compare for long-term ownership?",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/castle-hill/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "query": "how do you use your tax to pay off your mortgage in australia",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "query": "how does byford compare with nearby suburbs?",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/armadale/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "how does equity work",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "query": "how does negative gearing work",
+   "page": "https://rockwellfinancial.com.au/negative-gearing-explained-australia/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 60.2
+  },
+  {
+   "query": "how early will i pay off my mortgage",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 68
   },
   {
-   "query": "how to use equity to buy an investment property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
+   "query": "how is real estate an investment",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 69.5
+  },
+  {
+   "query": "how long does it take to pay off a mortgage",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 69
+   "position": 64
   },
   {
-   "query": "how to use equity to buy investment property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
+   "query": "how long is a depreciation schedule valid",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "query": "how long to pay mortgage off",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "query": "how long to pay off a mortgage",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "query": "how many properties to retire",
+   "page": "https://rockwellfinancial.com.au/property-retirement-income-australia/",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 75
+  },
+  {
+   "query": "how much is my house worth fremantle",
+   "page": "https://rockwellfinancial.com.au/property-investment/western-australia/fremantle/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "query": "how property investment works",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 48.2
+  },
+  {
+   "query": "how quick can i pay off my mortgage",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 66.5
+  },
+  {
+   "query": "how to buy an investment property",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "how to buy your first investment property",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "how to invest in property in australia",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "query": "how to make money from property",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "how to make money in property",
+   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "query": "how to pay down mortgage quicker",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 65.7
+  },
+  {
+   "query": "how to pay house off faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
+  },
+  {
+   "query": "how to pay off 400k mortgage in 5 years",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 70
+  },
+  {
+   "query": "how to pay off a mortgage in 10 years",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "query": "how to pay off home mortgage faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "how to pay off house faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "query": "how to pay off mortgage early",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "query": "how to pay off mortgage faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 43.5
+  },
+  {
+   "query": "how to pay off mortgage in 10 years",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "query": "how to pay off mortgage in 7 years",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 79.5
+  },
+  {
+   "query": "how to pay off my mortgage quicker",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "how to pay off your home loan faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "query": "how to pay off your mortgage early",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "how to pay off your mortgage faster",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "query": "how to pay off your mortgage in 7 years",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 62.4
+  },
+  {
+   "query": "how to pay your mortgage off sooner",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "how to read depreciation schedule",
+   "page": "https://rockwellfinancial.com.au/property-depreciation-schedule-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "query": "how to start investing in property",
+   "page": "https://rockwellfinancial.com.au/first-investment-property-australia-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "how to use equity in house",
+   "page": "https://rockwellfinancial.com.au/home-equity-investment-property-guide/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "query": "how to use tax to pay mortgage",
+   "page": "https://rockwellfinancial.com.au/pay-off-mortgage-faster-australia/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "query": "hurstville median house price",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/hurstville/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 47.7
+  },
+  {
+   "query": "hurstville suburb profile",
+   "page": "https://rockwellfinancial.com.au/property-investment/new-south-wales/hurstville/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "query": "in house asset rules",
+   "page": "https://rockwellfinancial.com.au/smsf-property-investment-rules/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 63.5
+  },
+  {
+   "query": "in-house asset rules",
+   "page": "https://rockwellfinancial.com.au/smsf-property-investment-rules/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "query": "income from property australia",
+   "page": "https://rockwellfinancial.com.au/investment-property-tax-deductions-australia/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 46
   },
   {
    "query": "interest only investment loans",
@@ -1252,637 +4465,29 @@
    "impressions": 2,
    "ctr": 0,
    "position": 91
-  },
-  {
-   "query": "interest only loan for investment property",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 81.5
-  },
-  {
-   "query": "interest only loan investment property",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 83
-  },
-  {
-   "query": "interest only loan vs principal and interest",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 74
-  },
-  {
-   "query": "interest only loans for investment properties",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 85.3
-  },
-  {
-   "query": "interest only vs principal and interest",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 90.1
-  },
-  {
-   "query": "interest only vs principal and interest on investment property",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 72
-  },
-  {
-   "query": "interest-only investment loans",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 98.7
-  },
-  {
-   "query": "investing with real estate",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 73
-  },
-  {
-   "query": "investment good",
-   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 60
-  },
-  {
-   "query": "investment loans interest only",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 95
-  },
-  {
-   "query": "investment property interest only",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 84.5
-  },
-  {
-   "query": "investment property loan interest only",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 85
-  },
-  {
-   "query": "investor interest only loan",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 90.5
-  },
-  {
-   "query": "is there any benefit to waiting for lower mortgage rates?",
-   "page": "https://rockwellfinancial.com.au/interest-rate-trap-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "is this a reputable company?",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "melbourne property market trends 2024",
-   "page": "https://rockwellfinancial.com.au/melbournes-2024-mid-year-housing-market-update/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 49
-  },
-  {
-   "query": "mortgage reduction",
-   "page": "https://rockwellfinancial.com.au/services/mortgage-reduction/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 35
-  },
-  {
-   "query": "morwell property growth",
-   "page": "https://rockwellfinancial.com.au/the-rise-and-rise-of-melbourne-residential-property/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 22.5
-  },
-  {
-   "query": "number 1",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "number 1",
-   "page": "https://rockwellfinancial.com.au/about/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "over 50s money",
-   "page": "https://rockwellfinancial.com.au/thinking-about-retirement-australia-40s-50s/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 88
-  },
-  {
-   "query": "over leverage meaning",
-   "page": "https://rockwellfinancial.com.au/over-leveraged-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "over leveraged",
-   "page": "https://rockwellfinancial.com.au/over-leveraged-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "over leveraged meaning",
-   "page": "https://rockwellfinancial.com.au/over-leveraged-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "overleverage",
-   "page": "https://rockwellfinancial.com.au/over-leveraged-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
-  },
-  {
-   "query": "principal and interest vs interest only",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 85.1
-  },
-  {
-   "query": "property debt fund australia",
-   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 77
-  },
-  {
-   "query": "property investment returns",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 26,
-   "ctr": 0,
-   "position": 58.1
-  },
-  {
-   "query": "property investments",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 53
-  },
-  {
-   "query": "property investor cash flow australia",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 80
-  },
-  {
-   "query": "property wealth creation",
-   "page": "https://rockwellfinancial.com.au/services/wealth-creation/",
-   "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 54.2
-  },
-  {
-   "query": "property wealth management",
-   "page": "https://rockwellfinancial.com.au/services/property-investment/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 68.8
-  },
-  {
-   "query": "real estate debt",
-   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 27,
-   "ctr": 0,
-   "position": 83.5
-  },
-  {
-   "query": "real estate financial advice",
-   "page": "https://rockwellfinancial.com.au/services/property-investment/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 42
-  },
-  {
-   "query": "real estate investing for cash flow",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 73
-  },
-  {
-   "query": "real estate investment",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 58.8
-  },
-  {
-   "query": "real estate market melbourne",
-   "page": "https://rockwellfinancial.com.au/the-rise-and-rise-of-melbourne-residential-property/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 28
-  },
-  {
-   "query": "realestateinvestment",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 45
-  },
-  {
-   "query": "retirement planning elwood",
-   "page": "https://rockwellfinancial.com.au/services/retirement-planning/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 32.5
-  },
-  {
-   "query": "rockbank property growth",
-   "page": "https://rockwellfinancial.com.au/the-rise-and-rise-of-melbourne-residential-property/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
-  {
-   "query": "rocket financial",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 0,
-   "impressions": 15,
-   "ctr": 0,
-   "position": 78.5
-  },
-  {
-   "query": "rockwall finance",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 5.7
-  },
-  {
-   "query": "rockwell finance",
-   "page": "https://rockwellfinancial.com.au/about/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
-   "query": "rockwell finance",
-   "page": "https://rockwellfinancial.com.au/contact/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 5.5
-  },
-  {
-   "query": "rockwell financial",
-   "page": "https://rockwellfinancial.com.au/about/",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 4.8
-  },
-  {
-   "query": "rockwell financial",
-   "page": "https://rockwellfinancial.com.au/book/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 3
-  },
-  {
-   "query": "rockwell financial",
-   "page": "https://rockwellfinancial.com.au/contact/",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 3.2
-  },
-  {
-   "query": "rockwell financial",
-   "page": "https://rockwellfinancial.com.au/how-we-work/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 5.8
-  },
-  {
-   "query": "rockwell financial",
-   "page": "https://rockwellfinancial.com.au/insights/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7.5
-  },
-  {
-   "query": "rockwell financial",
-   "page": "https://rockwellfinancial.com.au/services/",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 4.6
-  },
-  {
-   "query": "rockwell financial group",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 29.2
-  },
-  {
-   "query": "rockwell property",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
-  {
-   "query": "rockwell property",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "query": "the rockwell financial group",
-   "page": "https://rockwellfinancial.com.au/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
-   "query": "use equity to buy investment property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 84
-  },
-  {
-   "query": "using equity as a deposit",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 98
-  },
-  {
-   "query": "using equity to buy a house",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 85
-  },
-  {
-   "query": "using equity to buy an investment property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 90
-  },
-  {
-   "query": "using equity to buy house",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 79
-  },
-  {
-   "query": "using equity to buy investment property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 88.5
-  },
-  {
-   "query": "using equity to buy investment property sydney",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 54
-  },
-  {
-   "query": "using equity to purchase investment property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 83
-  },
-  {
-   "query": "using equity to purchase property",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 83
-  },
-  {
-   "query": "using home equity for investment properties",
-   "page": "https://rockwellfinancial.com.au/using-equity-to-buy-investment-property-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 99
-  },
-  {
-   "query": "wealth creation property",
-   "page": "https://rockwellfinancial.com.au/services/wealth-creation/",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 45.8
-  },
-  {
-   "query": "wealth creation property",
-   "page": "https://rockwellfinancial.com.au/two-returns-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 74
-  },
-  {
-   "query": "wealth creation property investment",
-   "page": "https://rockwellfinancial.com.au/services/wealth-creation/",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 48.5
-  },
-  {
-   "query": "wealth creation through property",
-   "page": "https://rockwellfinancial.com.au/services/wealth-creation/",
-   "clicks": 0,
-   "impressions": 33,
-   "ctr": 0,
-   "position": 41.3
-  },
-  {
-   "query": "wealth creation through property investment",
-   "page": "https://rockwellfinancial.com.au/services/wealth-creation/",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 36
-  },
-  {
-   "query": "what debt is good debt",
-   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 71.5
-  },
-  {
-   "query": "what is australia's most liveable city according to the global liveability report?",
-   "page": "https://rockwellfinancial.com.au/most-liveable-cities-australia-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
-  },
-  {
-   "query": "what is capital growth",
-   "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 23.7
-  },
-  {
-   "query": "what is capital growth in investment",
-   "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 27.3
-  },
-  {
-   "query": "what is capital growth in property",
-   "page": "https://rockwellfinancial.com.au/capital-growth-cash-flow-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 23
-  },
-  {
-   "query": "what is good debt",
-   "page": "https://rockwellfinancial.com.au/good-debt-property-investment-australia/",
-   "clicks": 0,
-   "impressions": 55,
-   "ctr": 0,
-   "position": 80.0
-  },
-  {
-   "query": "what is p&i repayment",
-   "page": "https://rockwellfinancial.com.au/interest-only-loan-australia-property-investment/",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 80
   }
  ],
  "devices": [
   {
    "device": "DESKTOP",
-   "clicks": 10,
-   "impressions": 483,
-   "ctr": 0.0207,
-   "position": 54.9
+   "clicks": 14,
+   "impressions": 1562,
+   "ctr": 0.009,
+   "position": 37.3
   },
   {
    "device": "MOBILE",
-   "clicks": 7,
-   "impressions": 161,
-   "ctr": 0.0435,
-   "position": 28.5
+   "clicks": 14,
+   "impressions": 1605,
+   "ctr": 0.0087,
+   "position": 16.1
   },
   {
    "device": "TABLET",
-   "clicks": 1,
-   "impressions": 5,
-   "ctr": 0.2,
-   "position": 42.2
+   "clicks": 2,
+   "impressions": 27,
+   "ctr": 0.0741,
+   "position": 20.4
   }
  ]
 }
