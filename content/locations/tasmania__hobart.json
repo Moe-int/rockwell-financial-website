@@ -4,8 +4,8 @@
   "kind": "suburb",
   "parent": "property-investment/tasmania",
   "state": "Tasmania",
-  "title": "Hobart CBD Property Market: Apartments and Rents 2026",
-  "description": "Hobart CBD property guide: 67.9% of homes rented at the 2021 Census and units valued at $768,935 in October 2026. See rents, yields and plans.",
+  "title": "Hobart Property Market 2026: CBD Apartments, Rents, Yields",
+  "description": "Hobart property market guide for the CBD: units valued at $768,935 in October 2026, two in three homes rented, yields and what is planned. Updated Dec 2026",
   "h1": "Investing in property in inner Hobart",
   "lede": "The suburb of Hobart covers the city centre and its edges, and it is a renters' market: around two in three homes were rented at the last Census, mostly apartments. Here is what the numbers show and what is planned for the CBD.",
   "img": "uploads/tasmania__hobart.jpg",
@@ -61,6 +61,6 @@
       "date": "2026-12-02"
     }
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-31",
   "img_credit": "uploads/tasmania__hobart.jpg | https://commons.wikimedia.org/wiki/File:Macquarie_Street_Hobart_CBD.jpg | CC BY-SA 3.0 | Mr Stan Zemanek at English Wikipedia"
 }
